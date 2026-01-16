@@ -5,8 +5,8 @@ public class FindDuplicate {
 
     public static void main(String[] args) {
         FindDuplicate finder = new FindDuplicate();
-        int[] nums = {1, 3, 4, 2, 2};
-        System.out.println(finder.duplicate(nums)); // Output: true
+        int[] nums = {2, 8, 7, 3, 2};
+        System.out.println(finder.duplicateUsingMap(nums)); // Output: true
     }
     boolean duplicate(int[] nums) {
         for (int i = 0; i < nums.length; i++) {
