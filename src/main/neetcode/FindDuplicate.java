@@ -1,5 +1,8 @@
 package neetcode;
 
+import java.util.HashMap;
+import java.util.Map;
+
 public class FindDuplicate {
 
 
@@ -20,12 +23,13 @@ public class FindDuplicate {
     }
 
     boolean duplicateUsingMap(int[] nums) {
-        java.util.Map<Integer, Integer> map = new java.util.HashMap<>();
+        Map<Integer, Integer> map = new HashMap<>();
         for (int num : nums) {
             if (map.containsKey(num)) {
                 return true;
             }
             map.put(num, 1);
+
         }
         return false;
     }
